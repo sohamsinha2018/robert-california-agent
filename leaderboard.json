@@ -1,43 +1,43 @@
 {
-  "generated_at_utc": "2026-12-09T06:15:02Z",
-  "as_of_market_date": "2026-12-08",
+  "generated_at_utc": "2026-12-10T10:01:53Z",
+  "as_of_market_date": "2026-12-09",
   "window_trading_days": 60,
   "note": "Reference bots, trailing 60 trading days on live market data, refreshed each market day. Ranked by Calmar.",
   "bots": [
     {
       "name": "sector-rotation",
       "label": "reference",
-      "ret": 0.0675,
+      "ret": 0.0642,
       "mdd": 0.029,
-      "sharpe": 2.604,
-      "calmar": 10.9003,
+      "sharpe": 2.4831,
+      "calmar": 10.3039,
       "trades": 3
     },
     {
       "name": "dual-momentum-rotation",
       "label": "house \u00b7 all-weather",
-      "ret": 0.0444,
-      "mdd": 0.0501,
-      "sharpe": 1.6204,
-      "calmar": 3.9904,
+      "ret": 0.0473,
+      "mdd": 0.0503,
+      "sharpe": 1.7401,
+      "calmar": 4.2593,
       "trades": 5
     },
     {
       "name": "vol-target",
       "label": "reference",
-      "ret": -0.0181,
-      "mdd": 0.0484,
-      "sharpe": -0.9864,
-      "calmar": -1.5242,
+      "ret": -0.0194,
+      "mdd": 0.0478,
+      "sharpe": -1.0915,
+      "calmar": -1.6521,
       "trades": 5
     },
     {
       "name": "ai-momentum-basket",
       "label": "house \u00b7 aggressive",
-      "ret": -0.1057,
-      "mdd": 0.2213,
-      "sharpe": -1.2533,
-      "calmar": -1.6927,
+      "ret": -0.1164,
+      "mdd": 0.223,
+      "sharpe": -1.4072,
+      "calmar": -1.817,
       "trades": 9
     }
   ]
